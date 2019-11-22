@@ -51,6 +51,7 @@ How does an enterprise embrace:
 Enterprise Cloud is the name of the solution space that is focused on solving for this problem. It must be open to the fact that, the solution has dimensions that are beyond technical; representing a big shift to a new way of working that requires new capabilities that are configured in new ways:
 - Moving to this world means becoming competent and successful in “Enterprise & Cloud Automation”
 - Recognizing that your competence and success today are mostly obsolete in this new works
+
 It is a hard problem that requires transformational change rather than incremental change. 
 This requires an operational cadence that can pivot or persevere - it needs to be in motion not static. 
 The mindset needs to appreciate that better decisions are a function of analytics applied to a volume of data\information - and we will know more in the future than today - so we need to be flexible to new learnings rather than fixed into a plan based on the knowledge of the past.
