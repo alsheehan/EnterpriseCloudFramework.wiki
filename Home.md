@@ -4,3 +4,5 @@ Software, the internet and API's are foreign concepts to the majority of the glo
 
 - Business, &
 - Employment
+
+This project will focus on establishing
