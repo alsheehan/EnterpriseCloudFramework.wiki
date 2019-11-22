@@ -9,6 +9,7 @@ The Paradox of Automation in the Enterprise is at the heart of what it means for
     - Are subject to the laws of [diminishing returns](https://en.wikipedia.org/wiki/Diminishing_returns)
 Law 3 – is by far the most impactful with regards to the Quality, Scalability, Resilience & Cost Curve.
 Software Automation, however, solves for the third law by removing the need for people to perform “routine operational tasks”. This is achieved by codify capability (defined as: an instance of a routine operational task or set of tasks). Once capability has been codified, it can be:
+
 1. Copied at zero marginal cost (copying text files\binaries)
 1. Distributed across the internet at zero marginal cost (leveraging monthly wifi\internet\data charges)
 1. Executed at a cost that is trending towards zero marginal cost (locally compute\memory cycles)
