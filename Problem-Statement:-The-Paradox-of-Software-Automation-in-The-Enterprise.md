@@ -7,6 +7,7 @@ The Paradox of Automation in the Enterprise is at the heart of what it means for
 1. People will perform routine tasks
     - Inconsistently and 
     - Are subject to the laws of [diminishing returns](https://en.wikipedia.org/wiki/Diminishing_returns)
+
 Law 3 – is by far the most impactful with regards to the Quality, Scalability, Resilience & Cost Curve.
 Software Automation, however, solves for the third law by removing the need for people to perform “routine operational tasks”. This is achieved by codify capability (defined as: an instance of a routine operational task or set of tasks). Once capability has been codified, it can be:
 
