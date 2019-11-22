@@ -5,4 +5,6 @@ Software, the internet and API's are foreign concepts to the majority of the glo
 - Business, &
 - Employment
 
-This project will focus on establishing
+This future is coming at us faster than we can handle it whilst we apply the traditional learning curve.
+
+We need to do something different - and software, the internet and API's contains a clue of how we can.
